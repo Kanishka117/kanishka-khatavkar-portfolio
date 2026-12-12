@@ -12,7 +12,7 @@ export const profile = {
   email: "kanishkakhatavkar117@gmail.com",
   linkedin: "https://www.linkedin.com/in/kanishka-khatavkar-a69375290",
   github: "https://github.com/Kanishka117",
-  resume: "/resume.pdf", // ✏️ place your PDF at public/resume.pdf
+  resume: "/resume.pdf",
   photo: "/profile.jpg",
   location: "Satara, Maharashtra, India",
 };
