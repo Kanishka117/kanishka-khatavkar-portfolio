@@ -22,7 +22,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_SITE_URL: https://kanishka117.github.io
+          VITE_SITE_URL: https://kanishka117.github.io/kanishka-khatavkar-portfolio
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
